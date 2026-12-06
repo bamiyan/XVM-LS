@@ -21,8 +21,7 @@ XVM-LS は、World of Warships (WoWS) の戦闘を自動で検出し、味方と
 
 ## クイックツアー
 
-<!-- 新しい動画 (xvm-ls-tour-web.mp4) を GitHub にアップロードしたら、下の URL を差し替える -->
-https://github.com/user-attachments/assets/11d10836-ce43-471b-9e7b-2fd3e6cbbee0
+https://github.com/user-attachments/assets/f10791a5-1f84-4ca7-b4a0-a86bf47bafa8
 
 ## できること
 
