@@ -1,0 +1,16 @@
+{
+  "name": "xvm-ls-site",
+  "version": "1.0.0",
+  "description": "XVM-LS のホームページ",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "license": "ISC",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "preact": "^11.3.0",
+    "preact-render-to-string": "^6.8.4"
+  }
+}
